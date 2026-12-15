@@ -3062,6 +3062,13 @@ if (
 }
 
 if (
+    answer === "verbs" &&
+    cleanText.includes("make sentences using the words")
+) {
+    similarity = 1;
+}
+
+if (
     answer === "mum" &&
     (cleanText === "mum" || cleanText === "mom")
 ) {
